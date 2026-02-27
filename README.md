@@ -10,15 +10,18 @@ Installation automatique d'un environnement shell optimisé pour la cybersécuri
 
 ## Installation rapide
 
+Via SSH :
 ```bash
-git clone https://github.com/VOTRE_USER/cyber-shell-setup.git
+git clone git@github.com:FumiVZ/cyber-shell-setup.git
 cd cyber-shell-setup
 ./install.sh
 ```
 
-Ou en une ligne :
+Via HTTPS :
 ```bash
-curl -sSL https://raw.githubusercontent.com/VOTRE_USER/cyber-shell-setup/main/install.sh | bash
+git clone https://github.com/FumiVZ/cyber-shell-setup.git
+cd cyber-shell-setup
+./install.sh
 ```
 
 ## Utilisation
